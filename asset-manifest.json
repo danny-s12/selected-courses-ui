@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/selected-courses-ui/static/css/main.4cf26e11.css",
+    "main.js": "/selected-courses-ui/static/js/main.a7d46419.js",
+    "static/js/453.be651fa1.chunk.js": "/selected-courses-ui/static/js/453.be651fa1.chunk.js",
+    "index.html": "/selected-courses-ui/index.html",
+    "main.4cf26e11.css.map": "/selected-courses-ui/static/css/main.4cf26e11.css.map",
+    "main.a7d46419.js.map": "/selected-courses-ui/static/js/main.a7d46419.js.map",
+    "453.be651fa1.chunk.js.map": "/selected-courses-ui/static/js/453.be651fa1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4cf26e11.css",
+    "static/js/main.a7d46419.js"
+  ]
+}
